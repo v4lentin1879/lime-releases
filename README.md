@@ -19,9 +19,9 @@ This repo hosts nothing but tagged releases. Each release ships platform-specifi
 3. Reload the window.
 4. Open the LIME workspace. Press Cmd+Shift+P (macOS) or Ctrl+Shift+P (Windows/Linux), type LIME: Open Workspace, and hit Enter. A first-run tour walks you through the rest.
 
-Update
+## Updates
 
-The extension polls this repo on startup and prompts you when a newer release is available. To update manually, repeat the install step with a fresher .vsix — code --install-extension overwrites in place.
+The extension polls this repo on startup and prompts you when a newer release is available. To update manually, repeat the install step with a fresher .vsix — code --install-extension overwrites in place or click the version in the status bar.
 
 Requirements
 
