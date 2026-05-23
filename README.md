@@ -16,7 +16,7 @@ This repo hosts nothing but tagged releases. Each release ships platform-specifi
    ```sh
    code --install-extension lime-workspace-<target>-X.Y.Z.vsix
    Or in VS Code: Extensions → ⋯ → Install from VSIX…
-3. Reload the window. The LIME sidebar appears next to the Explorer; intents start being captured the next time you run claude in the integrated terminal.
+3. Reload the window.
 4. Open the LIME workspace. Press Cmd+Shift+P (macOS) or Ctrl+Shift+P (Windows/Linux), type LIME: Open Workspace, and hit Enter. A first-run tour walks you through the rest.
 
 Update
