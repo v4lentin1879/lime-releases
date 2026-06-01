@@ -6,7 +6,7 @@ This repo hosts nothing but tagged releases. Each release ships platform-specifi
 
 - `lime-workspace-darwin-arm64-X.Y.Z.vsix` (Apple Silicon)
 - `lime-workspace-darwin-x64-X.Y.Z.vsix` (Intel Mac)
-- `lime-workspace-win32-x64-X.Y.Z.vsix` (Windows)
+- `lime-workspace-win32-x64-X.Y.Z.vsix` / `-win32-arm64-X.Y.Z.vsix` (Windows)
 - `lime-workspace-linux-x64-X.Y.Z.vsix` / `-linux-arm64-X.Y.Z.vsix` (Linux)
 
 ## Install
